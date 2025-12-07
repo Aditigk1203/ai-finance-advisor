@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Node
+node_modules/
+dist/
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+#.gitignore is just a normal text file that tells Git what NOT to upload (like venv, cache files, secrets, etc.)
