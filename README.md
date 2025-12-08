@@ -5,7 +5,7 @@ Designed to be extended with AI-based financial advice, voice input, and receipt
 
 ✨ Features
 
-✅ User Registration & Secure Login (JWT आधारित Authentication)
+✅ User Registration & Secure Login (JWT Authentication)
 
 ✅ Add Income & Expense Transactions
 
@@ -170,5 +170,4 @@ Cloud deployment
 
 👩‍💻 Developer
 
-Aditi (3rd Year Student)
-Built as a real-world FinTech + AI-ready project for internships & placements.
+Aditi Krishnan
